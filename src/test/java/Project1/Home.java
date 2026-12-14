@@ -6,6 +6,7 @@ public class Home {
 		
 		
 		System.out.println("hai");
+		System.out.println("Bye");
 	}
 
 }
